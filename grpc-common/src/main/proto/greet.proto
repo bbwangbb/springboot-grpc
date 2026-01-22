@@ -1,0 +1,19 @@
+syntax = "proto3";
+option java_multiple_files = true;
+//  这里包名就是最后service引用的包
+option java_package = "com.paws.game.grpccommon.grpc";
+option java_outer_classname = "GreetProto";
+package greet;
+// The greeting service definition.
+service GreetService {
+  // Sends a greeting
+  rpc Greet (GreetRequest) returns (GreetResponse);
+}
+// The request message containing the user's name.
+message GreetRequest {
+  string name = 1;
+}
+// The response message containing the greetings.
+message GreetResponse {
+  string greeting = 1;
+}

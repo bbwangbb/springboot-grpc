@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: grpc-client
+server:
+  port: 8081
+grpc:
+  # 若服务只做客户端(只引入client依赖)，可以不配置server端口(表示只是client)
+  server:
+    port: 9091
+  # grpc server配置
+  client:
+    # 服务名(@GrpcClient注解中填写)
+    grpc-server:
+      # 服务地址(除了static还有dns等)
+      address: static://localhost:9090
+      negotiation-type: PLAINTEXT

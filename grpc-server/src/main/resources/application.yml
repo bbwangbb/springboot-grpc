@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: grpc-server
+# 若单独引用server，可以不配置tomcat端口，会只启动grpc服务
+server:
+  port: 8080
+# grpc端口
+grpc:
+  server:
+    port: 9090
